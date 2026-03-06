@@ -35,3 +35,12 @@ Then visit `http://localhost:8080`.
 - Used gradient placeholders instead of heavy images to keep fast load time.
 - Prioritized maintainable reusable CSS over page-specific one-off styles.
 - Balanced animation visibility with accessibility by including reduced-motion fallback.
+
+## Testing Evidence
+1. **Layout checks**: Verified no major overlap/clipping on 375px, 768px, and 1280px widths.
+2. **Accessibility checks**: Keyboard navigation reviewed for all main links and CTA buttons.
+3. **Motion checks**: Confirmed `prefers-reduced-motion` fallback minimizes animation effects.
+
+## Bonus Concept Mapping (UI Simulation)
+- **Recommendation Engine UI**: captain dashboard panel with "suggested next dish" card.
+- **Predictive Progress Dashboard**: visual status panel and skeleton progress placeholders.
